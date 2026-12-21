@@ -49,7 +49,7 @@
 		"prisma": "7.10.1",
 		"sass": "^1.109.0",
 		"ts-node": "^10.9.2",
-		"tsx": "^4.23.15",
+		"tsx": "^4.23.16",
 		"typescript": "^6"
 	},
 	"packageManager": "pnpm@12.6.0"
