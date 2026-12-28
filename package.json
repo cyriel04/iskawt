@@ -46,7 +46,7 @@
 		"eslint-config-next": "16.5.3",
 		"jest": "^30.5.2",
 		"jest-environment-jsdom": "^30.5.2",
-		"prisma": "7.10.1",
+		"prisma": "8.0.1",
 		"sass": "^1.109.0",
 		"ts-node": "^10.9.2",
 		"tsx": "^4.23.16",
